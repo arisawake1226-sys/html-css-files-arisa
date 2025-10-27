@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Forms</title>
+</head>
+<body>
+    <form action="" method="">
+<label for="first-name">First Name</label>
+<input type="text" name="first_name" id="first-name"
+required
+minlength="5"
+maxlength="10"
+placeholder="First Name">
+<br>
+<label for="last name">Last Name</label>
+<input type="text" name="last_name" id="last-name">
+<br>
+<label for="age">Age</label>
+<input type="number" name="age" id="age" min="18" max="30">
+<br>
+<label for="username">Username</label>
+<input type="text" name="username" id="username">
+<br>
+<label for="password">Password</label>
+<input type="password" name="password" id="password">
+
+<br>
+<label for="bday">Birthday</label>
+<input type="date" name="bday" id="bday">
+
+<br>
+<label for="email">Email</label>
+<input type="email" name="email" id="email">
+
+<br>
+<label for="coments">Comment</label>
+<br>
+<textarea name="comments" id="comments" cols="50" rows="10"></textarea>
+<br>
+<p>Please select your favorite music genre:</p>
+<input type="radio" name="music" id="rock" value="rock">
+<label for="rock">Rock</label>
+
+<input type="radio" name="music" id="pop" value="pop">
+<label for="pop">Pop</label>
+
+<input type="radio" name="music" id="jazz" value="jazz">
+<label for="jazz">Jazz</label>
+
+<p>Please select your favorite food:</p>
+<input type="checkbox" name="food" id="ramen" value="ramen">
+<label for="ramen">Ramen</label>
+
+<input type="checkbox" name="food" id="sushi" value="sushi">
+<label for="sushi">Sushi</label>
+
+<input type="checkbox" name="food" id="curry" value="curry">
+<label for="curry">Curry</label>
+
+<br>
+
+<label for="device">What is your device?</label>
+<select name="device" id="device">
+  <option value="" hidden>Selecr device</option>
+  <option value="mecbook">Macbook </option>
+  <option value="ipad">iPad</option>
+  <option value="iphone">iPhone</option>
+</select>
+<br>
+
+<label for="car">Select a car:</label>
+<select name="car" id="car" multiple>
+    <option value="toyota">Toyota</option>
+    <option value="nissan">Nissan</option>
+    <option value="honda">Honda</option>
+</select>
+<br>
+
+<label for="image">Image:</label>
+<input type="file" name="image" id="image">
+
+<br><br>
+<input type="submit" value="Log In" name="btn_login">
+
+<button type="submit" name="btn_sign_up">Sign Up</button>
+
+<input type="reset" name="btn_clear" value="Clear">
+<br>
+<input type="image" src="assets/images/buttun1.webp" alt="This is an image button">
+
+    </form>
+</body>
+</html>
